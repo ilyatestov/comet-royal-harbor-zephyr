@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Black Ice",
+      "hasCanvas": false,
+      "bodyTextLen": 48,
+      "bodyTextHash": "ae88a968dbd406216db5d79f6152e481e45df6134d3125c8f9cc331a4601e9cc",
+      "bodyTextPrefix": "BLACK ICE Обложка 3000×3000, JPG СКАЧАТЬ ОБЛОЖКУ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/black-ice-white.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Black Ice",
+      "hasCanvas": false,
+      "bodyTextLen": 48,
+      "bodyTextHash": "ae88a968dbd406216db5d79f6152e481e45df6134d3125c8f9cc331a4601e9cc",
+      "bodyTextPrefix": "BLACK ICE Обложка 3000×3000, JPG СКАЧАТЬ ОБЛОЖКУ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/black-ice-white-mobile.png"
+    }
+  },
+  "brandWarnings": [
+    "BRAND NOTE: no custom public/og.jpg — the platform will serve the og.grok.me placeholder. Custom cards are the default for games of every kind (DOM board/word games included), whimsical apps, creative tools, and brand-forward pages — only plain utilities (converters, CRUD trackers, admin dashboards) keep the placeholder. If this app is not a plain utility, finish the brand-asset pass per /workspace/.grok/skills/og/SKILL.md."
+  ],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/black-ice-white.json"
+}
